@@ -1,0 +1,4 @@
+[gd_scene load_steps=1 format=3 uid="uid://d1l5u5g6k7q3h"]
+
+[node name="Main" type="Node"]
+script = ExtResource("1")

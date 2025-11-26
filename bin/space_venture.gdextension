@@ -1,0 +1,12 @@
+[configuration]
+
+entry_symbol = "space_venture_library_init"
+
+[libraries]
+
+windows.debug.x86_64 = "bin/libspaceventure.windows.debug.x86_64.dll"
+windows.release.x86_64 = "bin/libspaceventure.windows.release.x86_64.dll"
+linux.debug.x86_64 = "bin/libspaceventure.linux.debug.x86_64.so"
+linux.release.x86_64 = "bin/libspaceventure.linux.release.x86_64.so"
+macos.debug = "bin/libspaceventure.macos.debug.dylib"
+macos.release = "bin/libspaceventure.macos.release.dylib"
